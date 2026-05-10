@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Growing Role Play</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@900&display=swap" rel="stylesheet">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Montserrat', sans-serif; }
+        
+        body, html { 
+            height: 100%; 
+            background: #000; 
+            color: white; 
+            overflow: hidden; 
+        }
+
+        /* УЗОРЫ ИЗ КВАДРАТОВ (Рисуем кодом) */
+        .background {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            background-image: 
+                linear-gradient(rgba(121, 184, 82, 0.1) 2px, transparent 2px),
+                linear-gradient(90deg, rgba(121, 184, 82, 0.1) 2px, transparent 2px);
+            background-size: 60px 60px;
+            z-index: 1;
+        }
+
+        .shadow-overlay {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            background: radial-gradient(circle at 80% 20%, rgba(121, 184, 82, 0.1), transparent),
+                        linear-gradient(90deg, #000 20%, transparent 100%);
+            z-index: 2;
+        }
+
+        .content-wrapper {
+            display: flex;
+            height: 100vh;
+            position: relative;
+            z-index: 10;
+        }
+
+        /* БОКОВАЯ ПАНЕЛЬ */
+        .sidebar {
+            width: 300px;
+            background: rgba(10, 10, 10, 0.95);
+            border-right: 4px solid #79b852;
+            padding: 60px 30px;
+            display: flex;
+            flex-direction: column;
+            box-shadow: 20px 0 50px rgba(0,0,0,0.9);
+        }
+
+        .logo { 
+            font-size: 36px; 
+            color: #79b852; 
+            text-shadow: 0 0 25px rgba(121, 184, 82, 0.8); 
+            margin-bottom: 60px; 
+            text-align: center;
+        }
+
+        .nav-link {
+            background: rgba(255,255,255,0.03);
+            border: 1px solid rgba(121, 184, 82, 0.3);
+            color: #fff;
+            padding: 18px;
+            margin-bottom: 15px;
+            text-align: center;
+            border-radius: 12px;
+            text-decoration: none;
+            font-weight: bold;
+            text-transform: uppercase;
+            transition: 0.3s;
+        }
+
+        .nav-link:hover {
+            background: #79b852;
+            color: #000;
+            box-shadow: 0 0 30px #79b852;
+            transform: translateX(10px);
+        }
+
+        /* ОСНОВНОЙ КОНТЕНТ */
+        .main {
+            flex: 1;
+            padding: 100px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        /* ТЕ САМЫЕ СОЧНЫЕ БУКВЫ */
+        .hero-title {
+            font-size: 115px;
+            line-height: 0.85;
+            text-transform: uppercase;
+            color: #fff;
+            text-shadow: 0 0 35px rgba(121, 184, 82, 0.9);
+            margin-bottom: 30px;
+        }
+        .hero-title span { color: #79b852; }
+
+        /* ЦИТАТА */
+        .quote {
+            font-size: 24px;
+            color: #aaa;
+            font-style: italic;
+            border-left: 6px solid #79b852;
+            padding-left: 25px;
+            margin-bottom: 50px;
+            max-width: 800px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        /* КНОПКА Скачать */
+        .btn-play {
+            display: inline-block;
+            background: #79b852;
+            color: #fff;
+            padding: 25px 110px;
+            border-radius: 15px;
+            font-size: 36px;
+            font-weight: 900;
+            text-decoration: none;
+            text-transform: uppercase;
+            box-shadow: 0 0 60px rgba(121, 184, 82, 0.7);
+            border: 3px solid #fff;
+            transition: 0.4s;
+            width: fit-content;
+        }
+
+        .btn-play:hover {
+            transform: scale(1.1) translateY(-5px);
+            box-shadow: 0 0 90px #79b852;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="background"></div>
+    <div class="shadow-overlay"></div>
+
+    <div class="content-wrapper">
+        <aside class="sidebar">
+            <div class="logo">GROWING</div>
+            <a href="#" class="nav-link"><a href="main.html" class="nav-link">ГЛАВНАЯ</a> </a>
+            <a href="#" class="nav-link">РЕГИСТРАЦИЯ</a>
+            <a href="#" class="nav-link">МАГАЗИН</a>
+            <a href="#" class="nav-link">ФОРУМ</a>
+        </aside>
+
+        <main class="main">
+            <h1 class="hero-title">GROWING<br><span>ROLE PLAY</span></h1>
+            
+            <div class="quote">
+                «ЖИВИ ТАК, ЧТОБЫ ТВОЯ ИСТОРИЯ СТАЛА ЛЕГЕНДОЙ. <br>
+                ТВОЙ МИР. ТВОИ ПРАВИЛА.»
+            </div>
+
+            <a href="#" class="btn-play">Скачать</a>
+        </main>
+    </div>
+
+</body>
+</html>
